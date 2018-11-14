@@ -6,5 +6,5 @@
 2. The app finds questions using provided query and displays found questions on the results list.
 
 ### Robustness analysis
-![Combined Use cases](https://raw.githubusercontent.com/jarekb123/StackNow/master/StackNow.png)
+![Find questions use case](https://raw.githubusercontent.com/jarekb123/StackNow/master/wiki/FindQuestionsRobustness.png)
 

@@ -1,3 +1,4 @@
+> TODO: https://trello.com/c/bQ5VN0aa/23-extract-go-to-details-logic-to-domain-layer
 # Use cases diagram
 ![Use cases diagram](https://raw.githubusercontent.com/jarekb123/StackNow/master/wiki/UseCases.png)
 ## Find Questions Use Case

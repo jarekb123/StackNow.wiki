@@ -8,3 +8,16 @@
 ### Robustness analysis
 ![Find questions use case](https://raw.githubusercontent.com/jarekb123/StackNow/master/wiki/FindQuestionsRobustness.png)
 
+## Go To Details Use Case
+
+### Scenarios
+**Preconditions**
+* The app shows the non-empty search result list.
+
+**Main Scenario**
+1. User chooses item from search result list.
+2. The app shows screen using chosen item's details URL. 
+
+### Robustness analysis
+![GoToDetails robustness](https://raw.githubusercontent.com/jarekb123/StackNow/master/wiki/GoToDetails.png)
+

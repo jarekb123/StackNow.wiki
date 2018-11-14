@@ -12,7 +12,7 @@
 
 ### Scenarios
 **Preconditions**
-* The app shows the non-empty search result list.
+* The app is showing the non-empty search result list.
 
 **Main Scenario**
 1. User chooses item from search result list.

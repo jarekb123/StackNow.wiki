@@ -11,6 +11,12 @@
 ### Robustness analysis
 ![Find questions use case](https://raw.githubusercontent.com/jarekb123/StackNow/develop/wiki/FindQuestionsRobustness.png)
 
+## Show Notification Use Case
+### Scenarios
+**Main Scenario**
+1. Steps 1-2. from Find Questions Main Scenario
+2. The app starts finding questions on every predefined time. (eg. on every 15 minutes)  
+
 ## Go To Details Use Case
 
 ### Scenarios
